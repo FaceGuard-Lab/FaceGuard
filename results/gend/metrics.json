@@ -1,0 +1,37 @@
+{
+  "ffpp_test": {
+    "auroc": 0.98429,
+    "eer": 0.04286,
+    "n": 700,
+    "n_pos": 560,
+    "n_neg": 140
+  },
+  "faceshifter_test": {
+    "auroc": 0.8624,
+    "eer": 0.22143,
+    "n": 280,
+    "n_pos": 140,
+    "n_neg": 140
+  },
+  "dfd_test10": {
+    "auroc": 0.96447,
+    "eer": 0.07971,
+    "n": 497,
+    "n_pos": 369,
+    "n_neg": 128
+  },
+  "celebdf_518": {
+    "auroc": 0.94892,
+    "eer": 0.1467,
+    "n": 518,
+    "n_pos": 340,
+    "n_neg": 178
+  },
+  "dfd_nontest_val": {
+    "auroc": 0.97127,
+    "eer": 0.07702,
+    "n": 1849,
+    "n_pos": 1614,
+    "n_neg": 235
+  }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+work/
+weights/defakerone2/
+weights/clip-vit-large-patch14/
+weights/w600k_r50.onnx
+*.npz
+*.mp4
+*.avi
+*.zip
+.ruff_cache/

@@ -1,0 +1,114 @@
+{
+  "localization": {
+    "method": "TrackTempoNet-L/14-BiGRU (Cloud High-Precision)",
+    "ap_tiou_0_30": 83.94,
+    "ap_tiou_0_50": 79.02,
+    "ap_tiou_0_75": 73.33,
+    "frame_f1": 85.25,
+    "real_flips_per_min": 2.37,
+    "real_frame_fpr": 4.42,
+    "bg_fpr": 0.79
+  },
+  "identity": {
+    "dfd_test10": {
+      "n_pairs": 866,
+      "macro_f1": {
+        "mean": 0.80855,
+        "ci_low": 0.77986,
+        "ci_high": 0.83447
+      },
+      "q2_alert_auroc": {
+        "mean": 0.88312,
+        "ci_low": 0.85697,
+        "ci_high": 0.90634
+      },
+      "tpr_at_fpr_5pct": {
+        "mean": 0.41847,
+        "ci_low": 0.28623,
+        "ci_high": 0.66777
+      },
+      "tpr_at_fpr_1pct": {
+        "mean": 0.10607,
+        "ci_low": 0.05179,
+        "ci_high": 0.16587
+      },
+      "general_mode_has_ref_0_auroc": 0.97871,
+      "confusion_matrix": [
+        [
+          94,
+          2,
+          4,
+          0
+        ],
+        [
+          13,
+          266,
+          14,
+          40
+        ],
+        [
+          2,
+          2,
+          81,
+          15
+        ],
+        [
+          1,
+          57,
+          20,
+          255
+        ]
+      ]
+    },
+    "celebdf_cross_interview": {
+      "n_pairs": 966,
+      "macro_f1": {
+        "mean": 0.80322,
+        "ci_low": 0.77471,
+        "ci_high": 0.82889
+      },
+      "q2_alert_auroc": {
+        "mean": 0.97279,
+        "ci_low": 0.96303,
+        "ci_high": 0.98169
+      },
+      "tpr_at_fpr_5pct": {
+        "mean": 0.9,
+        "ci_low": 0.82794,
+        "ci_high": 0.93241
+      },
+      "tpr_at_fpr_1pct": {
+        "mean": 0.67059,
+        "ci_low": 0.16032,
+        "ci_high": 0.79024
+      },
+      "general_mode_has_ref_0_auroc": 0.95796,
+      "confusion_matrix": [
+        [
+          108,
+          0,
+          0,
+          0
+        ],
+        [
+          73,
+          267,
+          0,
+          0
+        ],
+        [
+          8,
+          1,
+          158,
+          11
+        ],
+        [
+          4,
+          25,
+          55,
+          256
+        ]
+      ]
+    }
+  }
+}

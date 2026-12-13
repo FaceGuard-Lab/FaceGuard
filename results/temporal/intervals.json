@@ -1,0 +1,1576 @@
+{
+  "spliced_Deepfakes_445_494": [
+    {
+      "t_start": 7.48,
+      "t_end": 10.92,
+      "duration": 3.44,
+      "peak_time": 8.24,
+      "peak_prob": 0.9885,
+      "mean_prob": 0.9776,
+      "start_frame": 187,
+      "end_frame": 273,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_026_012": [
+    {
+      "t_start": 7.84,
+      "t_end": 10.96,
+      "duration": 3.12,
+      "peak_time": 8.32,
+      "peak_prob": 0.9868,
+      "mean_prob": 0.9475,
+      "start_frame": 196,
+      "end_frame": 274,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_214_255": [
+    {
+      "t_start": 4.1,
+      "t_end": 8.2,
+      "duration": 4.1,
+      "peak_time": 4.6,
+      "peak_prob": 0.9913,
+      "mean_prob": 0.983,
+      "start_frame": 123,
+      "end_frame": 246,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_714_842": [
+    {
+      "t_start": 4.8,
+      "t_end": 7.64,
+      "duration": 2.84,
+      "peak_time": 6.92,
+      "peak_prob": 0.9823,
+      "mean_prob": 0.9374,
+      "start_frame": 120,
+      "end_frame": 191,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_494_445": [
+    {
+      "t_start": 8.32,
+      "t_end": 12.28,
+      "duration": 3.96,
+      "peak_time": 8.76,
+      "peak_prob": 0.9901,
+      "mean_prob": 0.9828,
+      "start_frame": 208,
+      "end_frame": 307,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_000_003": [
+    {
+      "t_start": 3.12,
+      "t_end": 8.08,
+      "duration": 4.96,
+      "peak_time": 3.44,
+      "peak_prob": 0.9875,
+      "mean_prob": 0.9551,
+      "start_frame": 78,
+      "end_frame": 202,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_880_135": [
+    {
+      "t_start": 6.5,
+      "t_end": 9.333,
+      "duration": 2.833,
+      "peak_time": 7.083,
+      "peak_prob": 0.9893,
+      "mean_prob": 0.9691,
+      "start_frame": 156,
+      "end_frame": 224,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_422_695": [
+    {
+      "t_start": 3.7,
+      "t_end": 8.4,
+      "duration": 4.7,
+      "peak_time": 4.0,
+      "peak_prob": 0.9866,
+      "mean_prob": 0.9727,
+      "start_frame": 111,
+      "end_frame": 252,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_755_759": [
+    {
+      "t_start": 5.8,
+      "t_end": 8.6,
+      "duration": 2.8,
+      "peak_time": 6.7,
+      "peak_prob": 0.9897,
+      "mean_prob": 0.9827,
+      "start_frame": 174,
+      "end_frame": 258,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_418_507": [
+    {
+      "t_start": 3.5,
+      "t_end": 7.5,
+      "duration": 4.0,
+      "peak_time": 4.75,
+      "peak_prob": 0.9292,
+      "mean_prob": 0.8118,
+      "start_frame": 84,
+      "end_frame": 180,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 8.417,
+      "t_end": 11.167,
+      "duration": 2.75,
+      "peak_time": 8.667,
+      "peak_prob": 0.9866,
+      "mean_prob": 0.9754,
+      "start_frame": 202,
+      "end_frame": 268,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_801_855": [
+    {
+      "t_start": 3.36,
+      "t_end": 7.36,
+      "duration": 4.0,
+      "peak_time": 5.32,
+      "peak_prob": 0.9902,
+      "mean_prob": 0.9591,
+      "start_frame": 84,
+      "end_frame": 184,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_759_755": [],
+  "spliced_Deepfakes_128_896": [
+    {
+      "t_start": 11.52,
+      "t_end": 15.52,
+      "duration": 4.0,
+      "peak_time": 12.04,
+      "peak_prob": 0.9908,
+      "mean_prob": 0.9797,
+      "start_frame": 288,
+      "end_frame": 388,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_280_249": [
+    {
+      "t_start": 11.5,
+      "t_end": 15.2,
+      "duration": 3.7,
+      "peak_time": 11.7,
+      "peak_prob": 0.9901,
+      "mean_prob": 0.9726,
+      "start_frame": 345,
+      "end_frame": 456,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_880_135": [
+    {
+      "t_start": 2.083,
+      "t_end": 3.0,
+      "duration": 0.917,
+      "peak_time": 2.417,
+      "peak_prob": 0.8807,
+      "mean_prob": 0.7256,
+      "start_frame": 50,
+      "end_frame": 72,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_924_917": [
+    {
+      "t_start": 37.32,
+      "t_end": 41.2,
+      "duration": 3.88,
+      "peak_time": 38.24,
+      "peak_prob": 0.9895,
+      "mean_prob": 0.9784,
+      "start_frame": 933,
+      "end_frame": 1030,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_445_494": [
+    {
+      "t_start": 2.04,
+      "t_end": 5.96,
+      "duration": 3.92,
+      "peak_time": 3.48,
+      "peak_prob": 0.9896,
+      "mean_prob": 0.9801,
+      "start_frame": 51,
+      "end_frame": 149,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_158_379": [
+    {
+      "t_start": 5.4,
+      "t_end": 9.6,
+      "duration": 4.2,
+      "peak_time": 5.7,
+      "peak_prob": 0.9668,
+      "mean_prob": 0.8644,
+      "start_frame": 162,
+      "end_frame": 288,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 10.9,
+      "t_end": 12.2,
+      "duration": 1.3,
+      "peak_time": 11.1,
+      "peak_prob": 0.8087,
+      "mean_prob": 0.6533,
+      "start_frame": 327,
+      "end_frame": 366,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_035_036": [
+    {
+      "t_start": 6.08,
+      "t_end": 9.2,
+      "duration": 3.12,
+      "peak_time": 8.64,
+      "peak_prob": 0.9849,
+      "mean_prob": 0.913,
+      "start_frame": 152,
+      "end_frame": 230,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_445_494": [
+    {
+      "t_start": 8.48,
+      "t_end": 11.4,
+      "duration": 2.92,
+      "peak_time": 9.04,
+      "peak_prob": 0.9862,
+      "mean_prob": 0.9192,
+      "start_frame": 212,
+      "end_frame": 285,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_142_138": [
+    {
+      "t_start": 6.48,
+      "t_end": 9.28,
+      "duration": 2.8,
+      "peak_time": 8.6,
+      "peak_prob": 0.9684,
+      "mean_prob": 0.9046,
+      "start_frame": 162,
+      "end_frame": 232,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_003_000": [
+    {
+      "t_start": 2.56,
+      "t_end": 6.08,
+      "duration": 3.52,
+      "peak_time": 4.16,
+      "peak_prob": 0.9851,
+      "mean_prob": 0.9537,
+      "start_frame": 64,
+      "end_frame": 152,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_423_421": [
+    {
+      "t_start": 7.56,
+      "t_end": 8.12,
+      "duration": 0.56,
+      "peak_time": 7.92,
+      "peak_prob": 0.843,
+      "mean_prob": 0.7598,
+      "start_frame": 189,
+      "end_frame": 203,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 27.44,
+      "t_end": 28.4,
+      "duration": 0.96,
+      "peak_time": 27.84,
+      "peak_prob": 0.8759,
+      "mean_prob": 0.7943,
+      "start_frame": 686,
+      "end_frame": 710,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 29.52,
+      "t_end": 30.08,
+      "duration": 0.56,
+      "peak_time": 29.72,
+      "peak_prob": 0.9545,
+      "mean_prob": 0.8795,
+      "start_frame": 738,
+      "end_frame": 752,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_367_371": [
+    {
+      "t_start": 5.2,
+      "t_end": 10.04,
+      "duration": 4.84,
+      "peak_time": 6.96,
+      "peak_prob": 0.9906,
+      "mean_prob": 0.9804,
+      "start_frame": 130,
+      "end_frame": 251,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_855_801": [
+    {
+      "t_start": 9.76,
+      "t_end": 11.16,
+      "duration": 1.4,
+      "peak_time": 10.68,
+      "peak_prob": 0.9845,
+      "mean_prob": 0.9551,
+      "start_frame": 244,
+      "end_frame": 279,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 13.24,
+      "t_end": 14.4,
+      "duration": 1.16,
+      "peak_time": 14.12,
+      "peak_prob": 0.9672,
+      "mean_prob": 0.8747,
+      "start_frame": 331,
+      "end_frame": 360,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_494_445": [
+    {
+      "t_start": 24.72,
+      "t_end": 27.48,
+      "duration": 2.76,
+      "peak_time": 25.72,
+      "peak_prob": 0.9888,
+      "mean_prob": 0.9796,
+      "start_frame": 618,
+      "end_frame": 687,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_724_725": [
+    {
+      "t_start": 0.7,
+      "t_end": 3.6,
+      "duration": 2.9,
+      "peak_time": 2.7,
+      "peak_prob": 0.9877,
+      "mean_prob": 0.9004,
+      "start_frame": 21,
+      "end_frame": 108,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 5.5,
+      "t_end": 8.8,
+      "duration": 3.3,
+      "peak_time": 6.3,
+      "peak_prob": 0.9913,
+      "mean_prob": 0.9705,
+      "start_frame": 165,
+      "end_frame": 264,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 9.7,
+      "t_end": 10.8,
+      "duration": 1.1,
+      "peak_time": 10.0,
+      "peak_prob": 0.8516,
+      "mean_prob": 0.6851,
+      "start_frame": 291,
+      "end_frame": 324,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 16.8,
+      "t_end": 19.9,
+      "duration": 3.1,
+      "peak_time": 17.2,
+      "peak_prob": 0.9506,
+      "mean_prob": 0.8112,
+      "start_frame": 504,
+      "end_frame": 597,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_701_579": [
+    {
+      "t_start": 6.8,
+      "t_end": 10.3,
+      "duration": 3.5,
+      "peak_time": 8.2,
+      "peak_prob": 0.9856,
+      "mean_prob": 0.978,
+      "start_frame": 204,
+      "end_frame": 309,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_691_732": [
+    {
+      "t_start": 9.92,
+      "t_end": 13.36,
+      "duration": 3.44,
+      "peak_time": 11.76,
+      "peak_prob": 0.9899,
+      "mean_prob": 0.9824,
+      "start_frame": 248,
+      "end_frame": 334,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_995_233": [],
+  "spliced_Deepfakes_319_352": [
+    {
+      "t_start": 12.28,
+      "t_end": 16.2,
+      "duration": 3.92,
+      "peak_time": 14.12,
+      "peak_prob": 0.9901,
+      "mean_prob": 0.9844,
+      "start_frame": 307,
+      "end_frame": 405,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_955_078": [
+    {
+      "t_start": 5.88,
+      "t_end": 9.6,
+      "duration": 3.72,
+      "peak_time": 8.48,
+      "peak_prob": 0.9887,
+      "mean_prob": 0.9739,
+      "start_frame": 147,
+      "end_frame": 240,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_429_404": [
+    {
+      "t_start": 2.24,
+      "t_end": 6.32,
+      "duration": 4.08,
+      "peak_time": 3.48,
+      "peak_prob": 0.9909,
+      "mean_prob": 0.9764,
+      "start_frame": 56,
+      "end_frame": 158,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_701_579": [
+    {
+      "t_start": 4.5,
+      "t_end": 7.9,
+      "duration": 3.4,
+      "peak_time": 4.7,
+      "peak_prob": 0.9853,
+      "mean_prob": 0.9783,
+      "start_frame": 135,
+      "end_frame": 237,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_695_422": [
+    {
+      "t_start": 3.6,
+      "t_end": 8.5,
+      "duration": 4.9,
+      "peak_time": 5.2,
+      "peak_prob": 0.9909,
+      "mean_prob": 0.9789,
+      "start_frame": 108,
+      "end_frame": 255,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_308_388": [
+    {
+      "t_start": 3.4,
+      "t_end": 7.7,
+      "duration": 4.3,
+      "peak_time": 3.7,
+      "peak_prob": 0.9911,
+      "mean_prob": 0.9566,
+      "start_frame": 102,
+      "end_frame": 231,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_670_661": [
+    {
+      "t_start": 12.36,
+      "t_end": 13.76,
+      "duration": 1.4,
+      "peak_time": 13.32,
+      "peak_prob": 0.9728,
+      "mean_prob": 0.8324,
+      "start_frame": 309,
+      "end_frame": 344,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_669_682": [
+    {
+      "t_start": 8.28,
+      "t_end": 13.88,
+      "duration": 5.6,
+      "peak_time": 9.88,
+      "peak_prob": 0.9919,
+      "mean_prob": 0.973,
+      "start_frame": 207,
+      "end_frame": 347,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_706_479": [
+    {
+      "t_start": 2.7,
+      "t_end": 6.8,
+      "duration": 4.1,
+      "peak_time": 3.5,
+      "peak_prob": 0.9907,
+      "mean_prob": 0.9432,
+      "start_frame": 81,
+      "end_frame": 204,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_739_865": [
+    {
+      "t_start": 1.6,
+      "t_end": 3.5,
+      "duration": 1.9,
+      "peak_time": 3.1,
+      "peak_prob": 0.9874,
+      "mean_prob": 0.9659,
+      "start_frame": 96,
+      "end_frame": 210,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_306_278": [
+    {
+      "t_start": 12.48,
+      "t_end": 16.44,
+      "duration": 3.96,
+      "peak_time": 15.4,
+      "peak_prob": 0.9899,
+      "mean_prob": 0.9558,
+      "start_frame": 312,
+      "end_frame": 411,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_158_379": [
+    {
+      "t_start": 1.5,
+      "t_end": 6.6,
+      "duration": 5.1,
+      "peak_time": 3.5,
+      "peak_prob": 0.9908,
+      "mean_prob": 0.9668,
+      "start_frame": 45,
+      "end_frame": 198,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_527_454": [
+    {
+      "t_start": 4.0,
+      "t_end": 8.2,
+      "duration": 4.2,
+      "peak_time": 5.4,
+      "peak_prob": 0.9898,
+      "mean_prob": 0.9801,
+      "start_frame": 120,
+      "end_frame": 246,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_048_029": [
+    {
+      "t_start": 12.52,
+      "t_end": 17.68,
+      "duration": 5.16,
+      "peak_time": 15.2,
+      "peak_prob": 0.9907,
+      "mean_prob": 0.9872,
+      "start_frame": 313,
+      "end_frame": 442,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_186_170": [
+    {
+      "t_start": 3.9,
+      "t_end": 4.6,
+      "duration": 0.7,
+      "peak_time": 4.1,
+      "peak_prob": 0.9825,
+      "mean_prob": 0.9463,
+      "start_frame": 117,
+      "end_frame": 138,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_047_862": [
+    {
+      "t_start": 1.8,
+      "t_end": 5.2,
+      "duration": 3.4,
+      "peak_time": 3.0,
+      "peak_prob": 0.9898,
+      "mean_prob": 0.9831,
+      "start_frame": 54,
+      "end_frame": 156,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_429_404": [
+    {
+      "t_start": 2.8,
+      "t_end": 5.4,
+      "duration": 2.6,
+      "peak_time": 3.08,
+      "peak_prob": 0.9903,
+      "mean_prob": 0.9828,
+      "start_frame": 70,
+      "end_frame": 135,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_529_633": [
+    {
+      "t_start": 2.8,
+      "t_end": 7.9,
+      "duration": 5.1,
+      "peak_time": 4.2,
+      "peak_prob": 0.9879,
+      "mean_prob": 0.979,
+      "start_frame": 84,
+      "end_frame": 237,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_917_924": [
+    {
+      "t_start": 4.88,
+      "t_end": 5.76,
+      "duration": 0.88,
+      "peak_time": 5.12,
+      "peak_prob": 0.9894,
+      "mean_prob": 0.9538,
+      "start_frame": 122,
+      "end_frame": 144,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 6.44,
+      "t_end": 7.48,
+      "duration": 1.04,
+      "peak_time": 7.0,
+      "peak_prob": 0.9886,
+      "mean_prob": 0.9672,
+      "start_frame": 161,
+      "end_frame": 187,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_161_141": [
+    {
+      "t_start": 4.7,
+      "t_end": 9.6,
+      "duration": 4.9,
+      "peak_time": 7.4,
+      "peak_prob": 0.9909,
+      "mean_prob": 0.9832,
+      "start_frame": 141,
+      "end_frame": 288,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_932_384": [
+    {
+      "t_start": 5.72,
+      "t_end": 9.16,
+      "duration": 3.44,
+      "peak_time": 5.88,
+      "peak_prob": 0.9854,
+      "mean_prob": 0.9662,
+      "start_frame": 143,
+      "end_frame": 229,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_321_288": [
+    {
+      "t_start": 7.2,
+      "t_end": 12.44,
+      "duration": 5.24,
+      "peak_time": 7.52,
+      "peak_prob": 0.9906,
+      "mean_prob": 0.9865,
+      "start_frame": 180,
+      "end_frame": 311,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_170_186": [
+    {
+      "t_start": 5.1,
+      "t_end": 7.8,
+      "duration": 2.7,
+      "peak_time": 6.7,
+      "peak_prob": 0.9808,
+      "mean_prob": 0.9319,
+      "start_frame": 153,
+      "end_frame": 234,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_682_669": [
+    {
+      "t_start": 22.16,
+      "t_end": 25.16,
+      "duration": 3.0,
+      "peak_time": 22.88,
+      "peak_prob": 0.9868,
+      "mean_prob": 0.9722,
+      "start_frame": 554,
+      "end_frame": 629,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_479_706": [
+    {
+      "t_start": 3.3,
+      "t_end": 8.0,
+      "duration": 4.7,
+      "peak_time": 4.3,
+      "peak_prob": 0.9862,
+      "mean_prob": 0.9769,
+      "start_frame": 99,
+      "end_frame": 240,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_741_731": [
+    {
+      "t_start": 1.44,
+      "t_end": 5.12,
+      "duration": 3.68,
+      "peak_time": 1.76,
+      "peak_prob": 0.983,
+      "mean_prob": 0.8747,
+      "start_frame": 36,
+      "end_frame": 128,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 6.56,
+      "t_end": 10.16,
+      "duration": 3.6,
+      "peak_time": 7.12,
+      "peak_prob": 0.9917,
+      "mean_prob": 0.9579,
+      "start_frame": 164,
+      "end_frame": 254,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_494_445": [],
+  "spliced_Deepfakes_741_731": [
+    {
+      "t_start": 1.44,
+      "t_end": 5.12,
+      "duration": 3.68,
+      "peak_time": 1.76,
+      "peak_prob": 0.983,
+      "mean_prob": 0.871,
+      "start_frame": 36,
+      "end_frame": 128,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 8.16,
+      "t_end": 11.12,
+      "duration": 2.96,
+      "peak_time": 8.96,
+      "peak_prob": 0.9909,
+      "mean_prob": 0.9747,
+      "start_frame": 204,
+      "end_frame": 278,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_190_176": [
+    {
+      "t_start": 3.1,
+      "t_end": 5.8,
+      "duration": 2.7,
+      "peak_time": 4.2,
+      "peak_prob": 0.9901,
+      "mean_prob": 0.9706,
+      "start_frame": 93,
+      "end_frame": 174,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_024_073": [
+    {
+      "t_start": 3.84,
+      "t_end": 8.48,
+      "duration": 4.64,
+      "peak_time": 6.8,
+      "peak_prob": 0.9773,
+      "mean_prob": 0.9217,
+      "start_frame": 96,
+      "end_frame": 212,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_452_550": [
+    {
+      "t_start": 2.7,
+      "t_end": 20.1,
+      "duration": 17.4,
+      "peak_time": 11.4,
+      "peak_prob": 0.9929,
+      "mean_prob": 0.9234,
+      "start_frame": 81,
+      "end_frame": 603,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_579_701": [
+    {
+      "t_start": 2.0,
+      "t_end": 6.7,
+      "duration": 4.7,
+      "peak_time": 2.3,
+      "peak_prob": 0.9896,
+      "mean_prob": 0.9522,
+      "start_frame": 60,
+      "end_frame": 201,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_634_660": [
+    {
+      "t_start": 6.8,
+      "t_end": 10.08,
+      "duration": 3.28,
+      "peak_time": 8.72,
+      "peak_prob": 0.9737,
+      "mean_prob": 0.9224,
+      "start_frame": 170,
+      "end_frame": 252,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_288_321": [
+    {
+      "t_start": 8.4,
+      "t_end": 12.16,
+      "duration": 3.76,
+      "peak_time": 9.48,
+      "peak_prob": 0.9903,
+      "mean_prob": 0.9858,
+      "start_frame": 210,
+      "end_frame": 304,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_634_660": [
+    {
+      "t_start": 6.72,
+      "t_end": 11.76,
+      "duration": 5.04,
+      "peak_time": 10.8,
+      "peak_prob": 0.9878,
+      "mean_prob": 0.9631,
+      "start_frame": 168,
+      "end_frame": 294,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_517_521": [
+    {
+      "t_start": 1.7,
+      "t_end": 6.8,
+      "duration": 5.1,
+      "peak_time": 3.0,
+      "peak_prob": 0.9905,
+      "mean_prob": 0.9825,
+      "start_frame": 51,
+      "end_frame": 204,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_399_488": [
+    {
+      "t_start": 4.433,
+      "t_end": 8.5,
+      "duration": 4.067,
+      "peak_time": 6.133,
+      "peak_prob": 0.9904,
+      "mean_prob": 0.9836,
+      "start_frame": 133,
+      "end_frame": 255,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_367_371": [
+    {
+      "t_start": 6.6,
+      "t_end": 8.52,
+      "duration": 1.92,
+      "peak_time": 7.44,
+      "peak_prob": 0.9858,
+      "mean_prob": 0.9684,
+      "start_frame": 165,
+      "end_frame": 213,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 9.56,
+      "t_end": 10.52,
+      "duration": 0.96,
+      "peak_time": 9.92,
+      "peak_prob": 0.9512,
+      "mean_prob": 0.8878,
+      "start_frame": 239,
+      "end_frame": 263,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_670_661": [
+    {
+      "t_start": 10.4,
+      "t_end": 12.88,
+      "duration": 2.48,
+      "peak_time": 10.6,
+      "peak_prob": 0.9907,
+      "mean_prob": 0.985,
+      "start_frame": 260,
+      "end_frame": 322,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_044_945": [
+    {
+      "t_start": 5.3,
+      "t_end": 9.3,
+      "duration": 4.0,
+      "peak_time": 6.3,
+      "peak_prob": 0.9856,
+      "mean_prob": 0.9469,
+      "start_frame": 159,
+      "end_frame": 279,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_190_176": [
+    {
+      "t_start": 2.0,
+      "t_end": 5.9,
+      "duration": 3.9,
+      "peak_time": 4.2,
+      "peak_prob": 0.9906,
+      "mean_prob": 0.9831,
+      "start_frame": 60,
+      "end_frame": 177,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_485_425": [
+    {
+      "t_start": 0.0,
+      "t_end": 10.5,
+      "duration": 10.5,
+      "peak_time": 6.7,
+      "peak_prob": 0.9926,
+      "mean_prob": 0.9026,
+      "start_frame": 0,
+      "end_frame": 315,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_851_552": [
+    {
+      "t_start": 0.917,
+      "t_end": 4.083,
+      "duration": 3.167,
+      "peak_time": 3.125,
+      "peak_prob": 0.9359,
+      "mean_prob": 0.7939,
+      "start_frame": 22,
+      "end_frame": 98,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 5.833,
+      "t_end": 8.375,
+      "duration": 2.542,
+      "peak_time": 8.042,
+      "peak_prob": 0.7933,
+      "mean_prob": 0.7321,
+      "start_frame": 140,
+      "end_frame": 201,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 11.375,
+      "t_end": 33.708,
+      "duration": 22.333,
+      "peak_time": 22.0,
+      "peak_prob": 0.9922,
+      "mean_prob": 0.8665,
+      "start_frame": 273,
+      "end_frame": 809,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_154_386": [
+    {
+      "t_start": 3.7,
+      "t_end": 8.1,
+      "duration": 4.4,
+      "peak_time": 5.5,
+      "peak_prob": 0.9874,
+      "mean_prob": 0.9801,
+      "start_frame": 111,
+      "end_frame": 243,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_906_847": [
+    {
+      "t_start": 4.5,
+      "t_end": 7.5,
+      "duration": 3.0,
+      "peak_time": 5.0,
+      "peak_prob": 0.9899,
+      "mean_prob": 0.9674,
+      "start_frame": 135,
+      "end_frame": 225,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_186_170": [
+    {
+      "t_start": 2.8,
+      "t_end": 7.8,
+      "duration": 5.0,
+      "peak_time": 4.8,
+      "peak_prob": 0.9904,
+      "mean_prob": 0.9873,
+      "start_frame": 84,
+      "end_frame": 234,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_488_399": [
+    {
+      "t_start": 7.4,
+      "t_end": 10.3,
+      "duration": 2.9,
+      "peak_time": 8.0,
+      "peak_prob": 0.9902,
+      "mean_prob": 0.9738,
+      "start_frame": 222,
+      "end_frame": 309,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_452_550": [
+    {
+      "t_start": 2.7,
+      "t_end": 14.7,
+      "duration": 12.0,
+      "peak_time": 6.3,
+      "peak_prob": 0.9854,
+      "mean_prob": 0.9131,
+      "start_frame": 81,
+      "end_frame": 441,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_759_755": [],
+  "spliced_FaceSwap_388_308": [
+    {
+      "t_start": 6.7,
+      "t_end": 11.0,
+      "duration": 4.3,
+      "peak_time": 10.3,
+      "peak_prob": 0.9892,
+      "mean_prob": 0.9515,
+      "start_frame": 201,
+      "end_frame": 330,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_919_015": [
+    {
+      "t_start": 6.8,
+      "t_end": 11.7,
+      "duration": 4.9,
+      "peak_time": 8.4,
+      "peak_prob": 0.9803,
+      "mean_prob": 0.8332,
+      "start_frame": 204,
+      "end_frame": 351,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_661_670": [
+    {
+      "t_start": 4.0,
+      "t_end": 7.36,
+      "duration": 3.36,
+      "peak_time": 4.28,
+      "peak_prob": 0.9904,
+      "mean_prob": 0.9826,
+      "start_frame": 100,
+      "end_frame": 184,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_759_755": [],
+  "spliced_FaceSwap_855_801": [
+    {
+      "t_start": 4.68,
+      "t_end": 9.84,
+      "duration": 5.16,
+      "peak_time": 7.6,
+      "peak_prob": 0.991,
+      "mean_prob": 0.9825,
+      "start_frame": 117,
+      "end_frame": 246,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_000_003": [
+    {
+      "t_start": 1.68,
+      "t_end": 5.84,
+      "duration": 4.16,
+      "peak_time": 4.72,
+      "peak_prob": 0.9794,
+      "mean_prob": 0.9031,
+      "start_frame": 42,
+      "end_frame": 146,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_517_521": [
+    {
+      "t_start": 8.4,
+      "t_end": 10.7,
+      "duration": 2.3,
+      "peak_time": 9.1,
+      "peak_prob": 0.9893,
+      "mean_prob": 0.9788,
+      "start_frame": 252,
+      "end_frame": 321,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_995_233": [
+    {
+      "t_start": 1.9,
+      "t_end": 3.4,
+      "duration": 1.5,
+      "peak_time": 2.8,
+      "peak_prob": 0.9775,
+      "mean_prob": 0.9113,
+      "start_frame": 57,
+      "end_frame": 102,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_420_257": [
+    {
+      "t_start": 3.6,
+      "t_end": 6.4,
+      "duration": 2.8,
+      "peak_time": 5.12,
+      "peak_prob": 0.9874,
+      "mean_prob": 0.9682,
+      "start_frame": 90,
+      "end_frame": 160,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_661_670": [],
+  "spliced_Deepfakes_953_974": [
+    {
+      "t_start": 9.6,
+      "t_end": 12.4,
+      "duration": 2.8,
+      "peak_time": 9.84,
+      "peak_prob": 0.9895,
+      "mean_prob": 0.9652,
+      "start_frame": 240,
+      "end_frame": 310,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_012_026": [
+    {
+      "t_start": 1.52,
+      "t_end": 2.32,
+      "duration": 0.8,
+      "peak_time": 2.0,
+      "peak_prob": 0.9376,
+      "mean_prob": 0.8086,
+      "start_frame": 38,
+      "end_frame": 58,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 3.28,
+      "t_end": 8.56,
+      "duration": 5.28,
+      "peak_time": 5.28,
+      "peak_prob": 0.9911,
+      "mean_prob": 0.9745,
+      "start_frame": 82,
+      "end_frame": 214,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_608_675": [
+    {
+      "t_start": 2.64,
+      "t_end": 5.76,
+      "duration": 3.12,
+      "peak_time": 2.8,
+      "peak_prob": 0.9913,
+      "mean_prob": 0.9874,
+      "start_frame": 66,
+      "end_frame": 144,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_048_029": [
+    {
+      "t_start": 7.2,
+      "t_end": 10.0,
+      "duration": 2.8,
+      "peak_time": 7.44,
+      "peak_prob": 0.9808,
+      "mean_prob": 0.8779,
+      "start_frame": 180,
+      "end_frame": 250,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_607_683": [
+    {
+      "t_start": 10.6,
+      "t_end": 13.2,
+      "duration": 2.6,
+      "peak_time": 11.6,
+      "peak_prob": 0.9901,
+      "mean_prob": 0.9859,
+      "start_frame": 318,
+      "end_frame": 396,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_705_707": [
+    {
+      "t_start": 7.3,
+      "t_end": 10.4,
+      "duration": 3.1,
+      "peak_time": 9.2,
+      "peak_prob": 0.9897,
+      "mean_prob": 0.9765,
+      "start_frame": 219,
+      "end_frame": 312,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_945_044": [],
+  "spliced_Deepfakes_691_732": [
+    {
+      "t_start": 14.36,
+      "t_end": 17.88,
+      "duration": 3.52,
+      "peak_time": 15.24,
+      "peak_prob": 0.9905,
+      "mean_prob": 0.9806,
+      "start_frame": 359,
+      "end_frame": 447,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_714_842": [
+    {
+      "t_start": 9.44,
+      "t_end": 11.96,
+      "duration": 2.52,
+      "peak_time": 9.76,
+      "peak_prob": 0.9909,
+      "mean_prob": 0.9866,
+      "start_frame": 236,
+      "end_frame": 299,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_425_485": [
+    {
+      "t_start": 4.4,
+      "t_end": 8.8,
+      "duration": 4.4,
+      "peak_time": 5.0,
+      "peak_prob": 0.9902,
+      "mean_prob": 0.9862,
+      "start_frame": 132,
+      "end_frame": 264,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_388_308": [
+    {
+      "t_start": 10.0,
+      "t_end": 14.4,
+      "duration": 4.4,
+      "peak_time": 11.6,
+      "peak_prob": 0.9761,
+      "mean_prob": 0.8641,
+      "start_frame": 300,
+      "end_frame": 432,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_308_388": [
+    {
+      "t_start": 5.5,
+      "t_end": 8.5,
+      "duration": 3.0,
+      "peak_time": 6.8,
+      "peak_prob": 0.9901,
+      "mean_prob": 0.9821,
+      "start_frame": 165,
+      "end_frame": 255,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_142_138": [
+    {
+      "t_start": 2.64,
+      "t_end": 5.6,
+      "duration": 2.96,
+      "peak_time": 3.04,
+      "peak_prob": 0.9909,
+      "mean_prob": 0.9598,
+      "start_frame": 66,
+      "end_frame": 140,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_462_467": [
+    {
+      "t_start": 12.4,
+      "t_end": 17.0,
+      "duration": 4.6,
+      "peak_time": 13.7,
+      "peak_prob": 0.9902,
+      "mean_prob": 0.9813,
+      "start_frame": 372,
+      "end_frame": 510,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_308_388": [
+    {
+      "t_start": 10.7,
+      "t_end": 14.1,
+      "duration": 3.4,
+      "peak_time": 13.5,
+      "peak_prob": 0.9777,
+      "mean_prob": 0.8835,
+      "start_frame": 321,
+      "end_frame": 423,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_974_953": [
+    {
+      "t_start": 8.0,
+      "t_end": 8.72,
+      "duration": 0.72,
+      "peak_time": 8.32,
+      "peak_prob": 0.9867,
+      "mean_prob": 0.9343,
+      "start_frame": 200,
+      "end_frame": 218,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_190_176": [],
+  "spliced_Deepfakes_467_462": [
+    {
+      "t_start": 3.8,
+      "t_end": 9.1,
+      "duration": 5.3,
+      "peak_time": 6.4,
+      "peak_prob": 0.9905,
+      "mean_prob": 0.9813,
+      "start_frame": 114,
+      "end_frame": 273,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_953_974": [
+    {
+      "t_start": 5.6,
+      "t_end": 9.92,
+      "duration": 4.32,
+      "peak_time": 5.76,
+      "peak_prob": 0.9904,
+      "mean_prob": 0.9357,
+      "start_frame": 140,
+      "end_frame": 248,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_855_801": [
+    {
+      "t_start": 9.16,
+      "t_end": 13.08,
+      "duration": 3.92,
+      "peak_time": 9.52,
+      "peak_prob": 0.9898,
+      "mean_prob": 0.9851,
+      "start_frame": 229,
+      "end_frame": 327,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_623_630": [],
+  "spliced_FaceSwap_170_186": [
+    {
+      "t_start": 2.7,
+      "t_end": 7.7,
+      "duration": 5.0,
+      "peak_time": 4.5,
+      "peak_prob": 0.991,
+      "mean_prob": 0.9816,
+      "start_frame": 81,
+      "end_frame": 231,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Deepfakes_714_842": [
+    {
+      "t_start": 4.36,
+      "t_end": 7.84,
+      "duration": 3.48,
+      "peak_time": 6.12,
+      "peak_prob": 0.9892,
+      "mean_prob": 0.9827,
+      "start_frame": 109,
+      "end_frame": 196,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_Face2Face_660_634": [
+    {
+      "t_start": 5.92,
+      "t_end": 9.28,
+      "duration": 3.36,
+      "peak_time": 6.8,
+      "peak_prob": 0.991,
+      "mean_prob": 0.9755,
+      "start_frame": 148,
+      "end_frame": 232,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_FaceSwap_135_880": [
+    {
+      "t_start": 7.0,
+      "t_end": 11.667,
+      "duration": 4.667,
+      "peak_time": 9.083,
+      "peak_prob": 0.9909,
+      "mean_prob": 0.9831,
+      "start_frame": 168,
+      "end_frame": 280,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ],
+  "spliced_NeuralTextures_625_650": [
+    {
+      "t_start": 4.56,
+      "t_end": 5.76,
+      "duration": 1.2,
+      "peak_time": 4.72,
+      "peak_prob": 0.9811,
+      "mean_prob": 0.8606,
+      "start_frame": 114,
+      "end_frame": 144,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 6.24,
+      "t_end": 7.36,
+      "duration": 1.12,
+      "peak_time": 6.72,
+      "peak_prob": 0.9692,
+      "mean_prob": 0.8984,
+      "start_frame": 156,
+      "end_frame": 184,
+      "subtype": "IDENTITY_SWAP"
+    },
+    {
+      "t_start": 8.56,
+      "t_end": 9.04,
+      "duration": 0.48,
+      "peak_time": 8.72,
+      "peak_prob": 0.9062,
+      "mean_prob": 0.8234,
+      "start_frame": 214,
+      "end_frame": 226,
+      "subtype": "IDENTITY_SWAP"
+    }
+  ]
+}

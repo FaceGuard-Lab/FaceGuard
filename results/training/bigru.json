@@ -1,0 +1,7 @@
+{
+  "val_frame_f1": 0.88,
+  "val_id_auroc": 0.9742,
+  "score": 0.9177,
+  "best_epoch": 6,
+  "train_seconds": 153.0
+}

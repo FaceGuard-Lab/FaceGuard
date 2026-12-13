@@ -1,0 +1,17 @@
+{
+  "threshold": 0.996378,
+  "n_total": 315,
+  "overall_auroc": {
+    "mean": 0.96918,
+    "ci_low": 0.94826,
+    "ci_high": 0.98541
+  },
+  "overall_f1_pct": 95.7,
+  "macro_threat_recall_pct": 90.57,
+  "real_camera_fpr_pct": 10.0,
+  "real_camera_specificity_pct": 90.0,
+  "full_aigc_drama_recall_pct": 67.5,
+  "real_shoot_df_fs_recall_pct": 100.0,
+  "unseen_faceshifter_recall_pct": 100.0,
+  "localized_spliced_recall_pct": 94.78
+}

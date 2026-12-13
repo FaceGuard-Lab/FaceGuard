@@ -1,0 +1,13 @@
+torch>=2.6
+torchvision>=0.21
+transformers==5.2.0
+accelerate>=1.0
+safetensors
+opencv-python-headless>=4.10
+onnxruntime>=1.18
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+av
+Pillow>=10
+PyYAML>=6

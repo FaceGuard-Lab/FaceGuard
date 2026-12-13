@@ -1,0 +1,25 @@
+# Initial profile for a 16GB GPU; not a guarantee of sufficient GPU memory.
+# Video-only baseline, not the paper's full entropy-routing system.
+model_id: defakerone2-preview-video-only-8m
+hf_repo: qcf568/DefakerOne2
+revision: 00111bb17f534a42fa66ccd07bb82390a0019174
+subfolder: preview
+dtype: bfloat16
+device: cuda:0
+attn_implementation: sdpa
+
+# Keep the default temporal sampling: uniformly cover the whole video.
+fps: 2.0
+min_frames: 4
+max_frames: 32
+num_frames: null
+
+# Total T*H*W budget is reduced from 25165824 to 8388608.
+# This lowers the spatial budget; it is not a per-frame dimension.
+min_video_pixels: 4096
+max_video_pixels: 8388608
+
+threshold: 0.5
+minimum_label_mass: 0.01
+strict_output: false
+seed: 20261209
