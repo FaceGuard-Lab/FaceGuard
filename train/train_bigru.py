@@ -20,6 +20,7 @@ from train.sequences import (
 
 
 def main():
+    """从轨迹缓存训练时序网络，保留验证分数最高的模型用于校准。"""
     npz_root = CACHE_ROOT / "npz"
     OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
     index_data = build_local_track_index(npz_root)
@@ -55,7 +56,22 @@ def main():
     best_meta: dict[str, Any] = {}
     t_train = time.time()
 
-    for ep in range(epochs):
+    history=[]
+    checkpoint = OUTPUTS_DIR / "train_bigru_resume.pt"
+    start=0
+    if checkpoint.exists():
+        state=torch.load(checkpoint,map_location="cpu",weights_only=True)
+        start=state["start"]
+        best_score,best_meta,history=state["metrics"]
+        opt.load_state_dict(state["opt"])
+        torch.set_rng_state(state["rng"])
+        torch.cuda.set_rng_state_all(state["cuda"])
+        model.load_state_dict(state["model"])
+        sched.load_state_dict(state["sched"])
+        import numpy as np
+        ds._rng=np.random.default_rng()
+        ds._rng.bit_generator.state=state["dataset"]
+    for ep in range(start,epochs):
         model.train()
         tot_loss, steps = 0.0, 0
         for batch in loader:
@@ -99,6 +115,14 @@ def main():
             best_meta = {**val_m, "best_epoch": ep + 1, "train_seconds": round(time.time() - t_train, 1)}
             model_cpu.save_checkpoint(ckpt_path, meta={"variant": "l14_bigru", **best_meta})
         model.to(device)
+
+        history.append(dict(epoch=ep+1,loss=tot_loss/steps,**val_m))
+        state=dict(start=ep+1,metrics=(best_score,best_meta,history),opt=opt.state_dict(),
+                   rng=torch.get_rng_state(),cuda=torch.cuda.get_rng_state_all(),model=model.state_dict(),sched=sched.state_dict(),dataset=ds._rng.bit_generator.state)
+        tmp=checkpoint.with_suffix(".tmp")
+        torch.save(state,tmp)
+        tmp.replace(checkpoint)
+        checkpoint.with_suffix(".json").write_text(json.dumps(history,indent=2))
 
     # 用验证集校准选中的权重。
     calib_l14_path = OUTPUTS_DIR / "calibration_params_l14.json"

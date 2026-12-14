@@ -8,6 +8,7 @@ from src.pipeline import FaceGuard, summarize
 
 
 class DecisionTest(unittest.TestCase):
+    """验证不同证据组合下的告警归属、拒判条件及双分支调用顺序。"""
     def test_other_person(self):
         got = summarize(False, [{"state": "TARGET_REAL"}, {"state": "NON_TARGET_FORGERY"}], True)
         self.assertEqual(got["target_status"], "no_local_alert")

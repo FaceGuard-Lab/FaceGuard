@@ -1,8 +1,5 @@
-"""Reproducible, video-only DefakerOne2 inference; no ms-swift dependency.
-
-This adapter is a first-token Real/Fake classifier, not the paper's complete
-entropy-routing pipeline. Heavy dependencies are imported only during inference.
-"""
+"""解码并采样整段视频，根据 DefakerOne2 首个输出位置的 Real/Fake 分数估计生成风险。仅使用视频输入，未实现论文的完整熵路由。
+推理时才加载模型依赖。"""
 
 from __future__ import annotations
 
@@ -23,6 +20,7 @@ DEFAULT_REVISION = "00111bb17f534a42fa66ccd07bb82390a0019174"
 
 @dataclasses.dataclass(frozen=True)
 class Settings:
+    """全画面模型的版本、解码预算、数据类型及分类阈值配置。"""
     model_id: str = "defakerone2-preview-video-only"
     hf_repo: str = "qcf568/DefakerOne2"
     revision: str = DEFAULT_REVISION
@@ -65,6 +63,7 @@ class Settings:
 
 
 def sha256_file(path: Path) -> str:
+    """计算文件的 SHA-256 摘要，供模型和样本完整性检查使用。"""
     digest = hashlib.sha256()
     with path.open("rb") as handle:
         for block in iter(lambda: handle.read(1024 * 1024), b""):
@@ -73,6 +72,7 @@ def sha256_file(path: Path) -> str:
 
 
 def load_settings(path: Path | None, overrides: dict[str, Any]) -> Settings:
+    """读取 YAML 配置并应用调用方指定的非空覆盖项。"""
     values: dict[str, Any] = {}
     if path is not None:
         import yaml
@@ -119,6 +119,7 @@ def exact_label_token_ids(tokenizer: Any) -> dict[str, list[int]]:
 
 
 def logsumexp(values: list[float]) -> float:
+    """在对数域稳定合并多个候选词元的分数，避免直接取指数造成溢出。"""
     if not values or any(not math.isfinite(value) for value in values):
         raise ValueError("class logits must be nonempty and finite")
     maximum = max(values)

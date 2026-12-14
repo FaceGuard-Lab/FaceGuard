@@ -24,6 +24,7 @@ from src.local_detector.bigru import TrackTempoNet
 
 
 def _load_track_from_npz(npz_path: Path, tid: int) -> dict[str, np.ndarray]:
+    """按轨迹编号读取同一人的帧索引、视觉分数、身份和质量特征。"""
     p = f"t{int(tid)}_"
     with np.load(npz_path, allow_pickle=False) as d:
         out = {
@@ -47,6 +48,7 @@ def _load_track_from_npz(npz_path: Path, tid: int) -> dict[str, np.ndarray]:
 
 
 def _get_all_tids(npz_path: Path) -> list[int]:
+    """读取当前视频缓存中保留的轨迹编号。"""
     with np.load(npz_path, allow_pickle=False) as d:
         return [int(x) for x in d["track_ids"]]
 
@@ -317,6 +319,7 @@ def evaluate_validation(
     dfd_val: list[dict[str, Any]],
     dfd_val_refs: dict[str, list[dict[str, Any]]],
 ) -> dict[str, float]:
+    """分别计算混剪验证集的帧级 F1 与 DFD 的身份 AUROC，用加权和选择时序模型。"""
     model.eval()
     all_y, all_p = [], []
     for it in spliced_val:

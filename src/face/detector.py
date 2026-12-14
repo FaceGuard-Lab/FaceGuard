@@ -1,4 +1,4 @@
-"""YuNet face detector wrapper supporting native resolution and fast downscaled detection."""
+"""调用 YuNet 检测人脸，返回原图坐标下的边框、五点关键点和置信度。"""
 
 from __future__ import annotations
 

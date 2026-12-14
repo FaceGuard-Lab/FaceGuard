@@ -1,4 +1,4 @@
-"""Five-point no-reflection similarity alignment for dual-scale crops (112x112 & 224x224)."""
+"""根据五点关键点对齐视频人脸，分别生成 ArcFace 的 112 像素和 CLIP 的 224 像素方形输入。"""
 
 from __future__ import annotations
 

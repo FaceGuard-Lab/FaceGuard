@@ -1,4 +1,4 @@
-"""TrackTempoNet: Image-quality-weighted temporal forgery localization & portrait identity fusion network."""
+"""定义 TrackTempoNet 和联合损失。双向 GRU 融合视觉、身份与质量信息，输出逐帧及轨迹级预测。"""
 
 from __future__ import annotations
 

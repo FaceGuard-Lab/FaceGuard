@@ -11,6 +11,7 @@ from train.train_gend import GenDCLIP, evaluate_model_on_clips, load_eval_clip_c
 
 
 def main():
+    """逐组加载测试视频的人脸，分别保存评测指标与逐视频分数。"""
     cli = argparse.ArgumentParser()
     cli.add_argument("--weights", type=Path, default=WEIGHTS)
     model = GenDCLIP(str(CLIP_PATH))

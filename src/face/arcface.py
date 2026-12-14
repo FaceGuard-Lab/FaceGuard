@@ -1,4 +1,4 @@
-"""ArcFace (w600k_r50.onnx) identity embedding & reference signal extractor."""
+"""用 ArcFace 提取身份向量，计算参考照相似度与相邻帧的身份变化。"""
 
 from __future__ import annotations
 
@@ -12,6 +12,7 @@ from ..config import get_arcface_onnx_path
 
 
 def l2_normalize(x: np.ndarray, axis: int = -1, eps: float = 1e-8) -> np.ndarray:
+    """按 L2 范数归一化身份向量，便于用点积计算余弦相似度。"""
     norm = np.linalg.norm(x, axis=axis, keepdims=True)
     return x / np.maximum(norm, eps)
 

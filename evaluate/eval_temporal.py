@@ -1,3 +1,5 @@
+"""从缓存轨迹评测篡改区间、逐帧判断、帧间稳定性和身份配对，保存定位明细与汇总指标。"""
+
 from __future__ import annotations
 
 import argparse
@@ -280,6 +282,7 @@ def _evaluate_l14_benchmarks(
 
 
 def main():
+    """读取时序模型、校准参数和轨迹缓存，分别保存汇总指标与逐视频定位结果。"""
     parser = argparse.ArgumentParser()
     parser.add_argument("--weights", type=Path, default=WEIGHTS)
     root = parser.parse_args().weights

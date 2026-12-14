@@ -1,4 +1,4 @@
-"""GenD-CLIP: CLIP vision backbone with LayerNorm-only fine-tuning and L2-normalized features."""
+"""定义 GenD-CLIP、成对图像增强与训练损失。微调视觉编码器的 LayerNorm 和分类头。"""
 
 from __future__ import annotations
 

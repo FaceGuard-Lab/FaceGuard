@@ -1,4 +1,4 @@
-"""Generate pixel-aligned seamless local splicing videos with 5-frame cosine transitions."""
+"""在标注时段混合同源真假视频帧，使用五帧余弦过渡并编码为 H.264 视频。"""
 
 from __future__ import annotations
 
@@ -26,6 +26,7 @@ def _cosine_weights(total_len: int, start: int, end: int, fade: int = 5) -> np.n
 
 
 def _write_h264(frames_bgr: list[np.ndarray], out_path: Path, fps: float) -> None:
+    """将 BGR 帧交给 FFmpeg 编码，先写临时文件，完成后再替换输出文件。"""
     out_path.parent.mkdir(parents=True, exist_ok=True)
     h, w = frames_bgr[0].shape[:2]
     tmp = out_path.with_suffix(".tmp.mp4")
@@ -76,6 +77,7 @@ def _write_h264(frames_bgr: list[np.ndarray], out_path: Path, fps: float) -> Non
 
 
 def _read_all_frames(path: Path) -> tuple[list[np.ndarray], float]:
+    """按解码顺序读取 BGR 帧和帧率，缺少帧率时按每秒 30 帧处理。"""
     cap = cv2.VideoCapture(str(path))
     if not cap.isOpened():
         raise IOError(f"Cannot open {path}")
@@ -91,6 +93,7 @@ def _read_all_frames(path: Path) -> tuple[list[np.ndarray], float]:
 
 
 def _reconstruct_one_spliced(spec: tuple[dict[str, Any], Path, Path]) -> str:
+    """按照清单重建一条混剪视频。若输出已存在则跳过，返回视频编号。"""
     rec, ffpp_root, out_mp4 = spec
     if out_mp4.is_file():
         return rec["video_id"]

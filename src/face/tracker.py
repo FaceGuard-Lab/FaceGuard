@@ -1,4 +1,4 @@
-"""Hungarian-matching multi-face tracklet builder using IoU + ArcFace appearance."""
+"""结合人脸框重叠程度和身份相似度，通过匈牙利算法关联相邻采样帧中的人脸。"""
 
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ from scipy.optimize import linear_sum_assignment
 
 
 def bbox_iou(a: np.ndarray, b: np.ndarray) -> float:
+    """计算两个以左上角坐标和宽高表示的人脸框的交并比。"""
     ax, ay, aw, ah = [float(v) for v in a]
     bx, by, bw, bh = [float(v) for v in b]
     x1 = max(ax, bx)
@@ -22,6 +23,7 @@ def bbox_iou(a: np.ndarray, b: np.ndarray) -> float:
 
 
 def _center_dist_norm(a: np.ndarray, b: np.ndarray) -> float:
+    """用两个框的面积平方根均值归一化中心距离，降低人脸大小对匹配的影响。"""
     ax, ay, aw, ah = [float(v) for v in a]
     bx, by, bw, bh = [float(v) for v in b]
     acx, acy = ax + aw * 0.5, ay + ah * 0.5

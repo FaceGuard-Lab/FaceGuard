@@ -7,6 +7,7 @@ from .global_detector.defakerone2 import DefakerOne2, load_settings, sha256_file
 
 
 def missing_files():
+    """仅检查外部模型文件是否存在，返回缺失的相对路径，不加载模型。"""
     paths = [get_arcface_onnx_path(), CLIP_PATH / "config.json", CLIP_PATH / "model.safetensors"]
     paths.extend(
         WEIGHTS / "defakerone2" / "preview" / f
@@ -24,6 +25,7 @@ def missing_files():
 
 
 def summarize(global_alert, tracks, has_ref):
+    """区分视频告警与目标人物告警。无有效轨迹且全片未告警时返回证据不足。"""
     valid = [t for t in tracks if not t["state"].startswith("LOW_QUALITY")]
     targets = [t for t in valid if t["state"].startswith("TARGET_")]
     local = any(t["state"] in ("TARGET_FORGERY_ALERT", "NON_TARGET_FORGERY") for t in valid)
@@ -42,6 +44,7 @@ def summarize(global_alert, tracks, has_ref):
 
 
 class FaceGuard:
+    """统一加载全画面与人脸分支，支持无参考照检测或指定目标人物。"""
     def __init__(self, device=None, weights=WEIGHTS):
         missing = missing_files()
         if missing:
@@ -54,6 +57,7 @@ class FaceGuard:
         self.global_model = DefakerOne2(self.settings, WEIGHTS / "defakerone2")
 
     def analyze(self, video, references=()):
+        """分析一条视频和至多三张参考照。即使全画面已告警，也继续运行人脸定位。"""
         video = Path(video)
         if not video.is_file():
             raise FileNotFoundError(video)

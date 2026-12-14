@@ -1,4 +1,4 @@
-"""Temperature scaling, ECE computation, and validation-set FPR quantile threshold calibration."""
+"""计算温度缩放、校准误差和负样本分位数阈值，并读写校准参数。"""
 
 from __future__ import annotations
 

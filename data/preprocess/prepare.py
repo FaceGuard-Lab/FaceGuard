@@ -11,6 +11,7 @@ from .splice import _reconstruct_one_spliced
 
 
 def main():
+    """先还原固定混剪，再为所有数据源建立提取任务并写出样本清单。"""
     cli = argparse.ArgumentParser()
     cli.add_argument("datasets", type=Path)
     cli.add_argument("--workers", type=int, default=4)

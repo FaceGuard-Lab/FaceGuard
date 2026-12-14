@@ -10,6 +10,7 @@ from src.pipeline import FaceGuard
 
 
 def main():
+    """读取 JSONL 清单，按真实标签统计各类判定，保留错误记录并检查重复视频。"""
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("manifest", type=Path, help="JSONL，每行包含 video、label 及可选 references")
     p.add_argument("--weights", type=Path, default=WEIGHTS)

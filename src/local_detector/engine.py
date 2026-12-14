@@ -25,6 +25,7 @@ from .gend import GenDCLIP
 
 
 class LocalDetector:
+    """管理人脸分支模型，将视频拆分为人物轨迹并逐条判定。"""
     def __init__(self, device="cpu", weights=WEIGHTS):
         self.device = device
         self.yunet = YuNetDetector()

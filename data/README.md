@@ -1,6 +1,6 @@
 # 数据集与划分
 
-我们用 FF++ 和 Google DFD 训练人脸分支。FF++ 提供同一底片的真实版本与伪造版本，便于构造局部篡改。DFD 含同一演员在不同场景中的录像，可把参考照和待检轨迹取自不同场景。
+人脸分支使用 FF++ 和 Google DFD 训练。FF++ 提供同一底片的真实版本与伪造版本，便于构造局部篡改。DFD 含同一演员在不同场景中的录像，可把参考照和待检轨迹取自不同场景。
 
 ## 训练和验证
 
@@ -41,4 +41,4 @@ Celeb-DF-v2/Celeb-synthesis/
 Celeb-DF-v2/YouTube-real/
 ```
 
-全画面评测另用一个根目录。解压 [GenBuster](https://huggingface.co/datasets/l8cv/GenBuster-200K-mini)、[ViF-CoT](https://huggingface.co/datasets/JoeLeelyf/ViF-CoT-4K) 和 [FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) 后，按清单中的 `dataset/archive_member` 放置对应文件。
+全画面评测另用一个根目录。解压 [GenBuster](https://huggingface.co/datasets/l8cv/GenBuster-200K-mini)、[ViF-CoT](https://huggingface.co/datasets/JoeLeelyf/ViF-CoT-4K) 和 [FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) 后，按清单中的 `dataset/archive_member` 放置对应文件。ViF-CoT 有 90 条样本缺少独立的 SHA-256 值，需在全画面评测根目录保留原始 `source_videos.zip`。评测程序先校验压缩包，再对照包内文件检查解压后的视频。

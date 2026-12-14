@@ -9,6 +9,7 @@ from src.pipeline import FaceGuard, missing_files
 
 
 def main():
+    """解析输入、参考照和设备参数。检查模式仅报告外部权重文件是否齐备。"""
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("video", nargs="?", type=Path)
     cli.add_argument("--reference", action="append", default=[], type=Path)

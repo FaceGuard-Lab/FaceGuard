@@ -14,10 +14,12 @@ CLIP_PATH = WEIGHTS / "clip-vit-large-patch14"
 
 
 def get_cache_root():
+    """返回本次运行存放预处理数据和训练产物的工作目录。"""
     return CACHE_ROOT
 
 
 def get_arcface_onnx_path():
+    """返回 ArcFace 身份模型的本地路径。"""
     return WEIGHTS / "w600k_r50.onnx"
 
 

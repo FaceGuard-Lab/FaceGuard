@@ -26,6 +26,7 @@ _WORKER_DET_LOW: Optional[YuNetDetector] = None
 
 
 def _init_worker(yunet_path: str, score_thresh: float) -> None:
+    """每个子进程各自初始化常规和低阈值检测器，限制 OpenCV 线程数以减少并行争用。"""
     global _WORKER_DET, _WORKER_DET_LOW
     cv2.setNumThreads(1)
     _WORKER_DET = YuNetDetector(model_path=yunet_path, score_threshold=score_thresh, max_det_dim=720)
@@ -33,6 +34,7 @@ def _init_worker(yunet_path: str, score_thresh: float) -> None:
 
 
 def _sample_indices(total_frames: int, mode: str, fps: float) -> np.ndarray:
+    """根据采样模式、帧率和视频长度生成待解码的帧编号。"""
     if total_frames <= 0:
         return np.zeros((0,), dtype=np.int32)
     if mode == "full":

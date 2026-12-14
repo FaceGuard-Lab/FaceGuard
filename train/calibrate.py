@@ -27,12 +27,14 @@ from src.local_detector.calibrator import (
 from train.sequences import _load_track_from_npz, build_local_track_index
 
 
+@torch.no_grad()
 def calibrate_from_validation(
     ckpt_path: Path,
     npz_root: Path,
     out_params_path: Path,
     out_report_dir: Path,
 ) -> CalibrationParams:
+    """加载选定的时序模型，仅使用验证轨迹拟合温度和阈值，保存参数及校准报告。"""
     index_data = build_local_track_index(npz_root)
     model, _ = TrackTempoNet.load_checkpoint(ckpt_path, map_location="cpu")
     model.eval()
@@ -150,7 +152,7 @@ def calibrate_from_validation(
     tau_1pct = fit_neyman_pearson_threshold(neg_arr, 0.01)
     tau_5pct = fit_neyman_pearson_threshold(neg_arr, 0.05)
 
-    # Identity calibration + balanced F1 threshold search
+    # 在验证集上比较候选阈值的身份匹配准确率，分数相同时保留较小的阈值。
     z_id = np.asarray(id_logits_all, dtype=np.float64)
     y_id = np.asarray(id_labels_all, dtype=np.float64)
     ts_id = fit_temperature_scaling(z_id, y_id)
@@ -209,6 +211,7 @@ def calibrate_from_validation(
 
 
 def main() -> None:
+    """从命令行读取模型、缓存和报告路径，单独执行验证集校准。"""
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--ckpt", type=Path, default=TRACK_TEMPO_MODELS_DIR / "track_tempo_l14_bigru.pt")
     p.add_argument("--npz-root", type=Path, default=CACHE_ROOT / "npz")

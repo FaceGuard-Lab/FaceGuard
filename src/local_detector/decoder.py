@@ -1,4 +1,4 @@
-"""Dual-threshold forgery interval extraction [t_start, t_end] & five-state business matrix decision."""
+"""用高低双阈值将帧分数转换为可疑区间，合并相邻片段，结合质量与身份信息判定轨迹状态。"""
 
 from __future__ import annotations
 

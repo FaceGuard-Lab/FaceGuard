@@ -1,3 +1,5 @@
+"""分批处理对齐人脸，按输入顺序返回视觉向量、真假分数和篡改类型分数。"""
+
 import numpy as np
 import torch
 
@@ -13,6 +15,7 @@ def _infer_gend_crops(
     device: str,
     batch_size: int = 128,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """接收 N 张 RGB 人脸，返回 N 行特征、两类真假分数和三类类型分数。输入为空时保留各输出的列数。"""
     if len(crops_224) == 0:
         return (
             np.zeros((0, model.hidden_size), dtype=np.float16),

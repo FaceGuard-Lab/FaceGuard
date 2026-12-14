@@ -23,6 +23,7 @@ from src.local_detector.gend import GenDCLIP, GenDLoss, PairedSymmetricAugmentor
 
 
 def compute_eer(y_true: np.ndarray, y_score: np.ndarray) -> float:
+    """选取误报率与漏报率最接近的 ROC 点，以两者平均值估计等错误率。"""
     fpr, tpr, _ = roc_curve(y_true, y_score)
     fnr = 1.0 - tpr
     idx = int(np.nanargmin(np.abs(fnr - fpr)))
@@ -30,6 +31,7 @@ def compute_eer(y_true: np.ndarray, y_score: np.ndarray) -> float:
 
 
 def eval_binary_metrics(records: list[dict[str, Any]]) -> dict[str, Any]:
+    """按视频计算 AUROC 和等错误率。样本仅含一类时，两个指标均返回空值。"""
     y_true = np.array([r["label"] for r in records], dtype=np.int32)
     y_score = np.array([r["score"] for r in records], dtype=np.float64)
     if len(np.unique(y_true)) < 2:
@@ -78,6 +80,7 @@ class PairedFFPPDataset(Dataset):
 
 
 def _collate_pairs(batch):
+    """交替排列同源真帧和假帧，保持成对损失所需的顺序，再执行 CLIP 归一化。"""
     imgs, y_bin, y_type = [], [], []
     for r_img, f_img, rb, fb, rt, ft in batch:
         imgs.append(r_img)
@@ -305,6 +308,7 @@ def train_gend(
     grad_accum: int = 1,
     device: str = "cuda",
 ) -> dict[str, Any]:
+    """在 FF++ 帧对上更新视觉模型，用 DFD 监控集选轮。最佳增量供推理使用，逐轮断点另存优化器和随机状态。"""
     torch.cuda.empty_cache()
     variant_name = "gend_l14_sym"
     backbone_name = str(CLIP_PATH)
@@ -347,7 +351,17 @@ def train_gend(
     global_step = 0
     eval_bs = 64
 
-    for epoch in range(epochs):
+    checkpoint = OUTPUTS_DIR / "train_gend_resume.pt"
+    start=0
+    if checkpoint.exists():
+        state=torch.load(checkpoint,map_location="cpu",weights_only=True)
+        start=state["start"]
+        best_epoch,best_dfd_auroc,global_step,history=state["metrics"]
+        optimizer.load_state_dict(state["opt"])
+        torch.set_rng_state(state["rng"])
+        torch.cuda.set_rng_state_all(state["cuda"])
+        model.load_state_dict(state["delta"],strict=False)
+    for epoch in range(start,epochs):
         t0 = time.time()
         model.train()
         running_loss = 0.0
@@ -412,6 +426,13 @@ def train_gend(
                 },
             )
 
+        state=dict(start=epoch+1,metrics=(best_epoch,best_dfd_auroc,global_step,history),opt=optimizer.state_dict(),
+                   rng=torch.get_rng_state(),cuda=torch.cuda.get_rng_state_all(),delta=model.delta_state_dict())
+        tmp=checkpoint.with_suffix(".tmp")
+        torch.save(state,tmp)
+        tmp.replace(checkpoint)
+        checkpoint.with_suffix(".json").write_text(json.dumps(history,indent=2))
+
     del model, optimizer
     gc.collect()
     torch.cuda.empty_cache()
@@ -429,6 +450,7 @@ def train_gend(
 
 
 def main():
+    """构造 DFD 监控子集和 FF++ 训练帧对，保存最优增量权重及逐轮指标。"""
     manifest = json.loads((CACHE_ROOT / "extract_manifest.json").read_text(encoding="utf8"))
     OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
     dfd_raw = load_eval_clip_crops(manifest, target_buckets={"dfd_nontest_val"}, max_frames=32)[

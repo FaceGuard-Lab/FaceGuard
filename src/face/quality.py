@@ -1,4 +1,4 @@
-"""6 face quality indicators (area, confidence, sharpness, yaw, alignment residual, velocity) for frame weighting."""
+"""计算面积、置信度、清晰度、偏航、对齐残差和运动速度六项质量特征。"""
 
 from __future__ import annotations
 

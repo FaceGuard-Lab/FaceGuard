@@ -1,3 +1,5 @@
+"""读取裁脸和跟踪数据，用选定的 GenD 权重重算视觉特征，按轨迹保存数组和索引。"""
+
 from __future__ import annotations
 
 import argparse
@@ -13,6 +15,7 @@ from src.local_detector.gend import GenDCLIP
 
 
 def main():
+    """读取提取清单，过滤长度不足三帧的轨迹，将特征文件的位置写入 track_index.json。"""
     cli = argparse.ArgumentParser()
     cli.add_argument("--weights", type=Path, default=WEIGHTS)
     device = "cuda" if torch.cuda.is_available() else "cpu"

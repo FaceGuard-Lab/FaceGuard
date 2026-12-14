@@ -10,18 +10,31 @@ from src.global_detector.defakerone2 import DefakerOne2, load_settings, sha256_f
 
 
 def main():
+    """逐条检查视频内容并推理。缺少单文件摘要时，以已校验的压缩包内对应文件为准。"""
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("root", type=Path)
     args = cli.parse_args()
     rows = json.loads((ROOT / "data/manifests/expanded300.json").read_text(encoding="utf8"))["rows"]
     cfg = load_settings(ROOT / "configs/release.yaml", {})
     net = DefakerOne2(cfg, WEIGHTS / "defakerone2")
+    verified = set()
     totals = defaultdict(list)
     OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
     with (OUTPUTS_DIR / "defaker.jsonl").open("w", encoding="utf8") as f:
         for row in rows:
             path = args.root / row["dataset"] / row["archive_member"]
-            if sha256_file(path) != row["sha256"]:
+            expected = row["sha256"]
+            if not expected:
+                import zipfile, hashlib
+                rel = json.loads((ROOT / "data/manifests/expanded300.json").read_text(encoding="utf8"))["releases"][row["dataset"]]
+                archive = args.root / rel["archive"]
+                if archive not in verified:
+                    if sha256_file(archive) != rel["sha256"]:
+                        raise ValueError(str(archive))
+                    verified.add(archive)
+                with zipfile.ZipFile(archive) as z:
+                    expected = hashlib.sha256(z.read(row["archive_member"])).hexdigest()
+            if sha256_file(path) != expected:
                 raise ValueError(f"视频校验失败: {path}")
             score = float(net.predict(path)["score_fake"])
             y = int(row["label"])

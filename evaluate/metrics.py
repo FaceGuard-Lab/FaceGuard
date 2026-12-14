@@ -1,4 +1,4 @@
-"""Shared statistical metrics: Bootstrap 95% CI, AP@tIoU, Flips/min, Macro-F1, TPR@FPR."""
+"""计算时间区间重叠率、定位 AP、帧间翻转次数及自助采样置信区间等指标。"""
 
 from __future__ import annotations
 
@@ -9,6 +9,7 @@ from sklearn.metrics import auc, f1_score, roc_curve
 
 
 def compute_eer(y_true: np.ndarray, y_score: np.ndarray) -> float:
+    """选取误报率与漏报率最接近的 ROC 点，以两者平均值估计等错误率。"""
     fpr, tpr, _ = roc_curve(y_true, y_score)
     fnr = 1.0 - tpr
     idx = int(np.nanargmin(np.abs(fnr - fpr)))
@@ -59,6 +60,7 @@ def bootstrap_ci(
 
 
 def segment_tiou(pred_span: tuple[float, float], gt_span: tuple[float, float]) -> float:
+    """将两个时间段的重叠时长除以并集时长，衡量区间定位精度。"""
     ps, pe = pred_span
     gs, ge = gt_span
     inter = max(0.0, min(pe, ge) - max(ps, gs))
@@ -109,6 +111,7 @@ def compute_temporal_ap(
 
 
 def compute_flips_per_min(binary_preds: np.ndarray, duration_sec: float) -> float:
+    """统计相邻采样点之间真假判断的切换次数，再按视频时长换算到每分钟。"""
     b = np.asarray(binary_preds, dtype=np.int32)
     if len(b) <= 1 or duration_sec <= 0:
         return 0.0
@@ -134,6 +137,7 @@ def compute_aurc(
 def bootstrap_macro_f1(
     y_true: np.ndarray, y_pred: np.ndarray, n_boot: int = 1000, seed: int = 42
 ) -> dict[str, float]:
+    """成对重采样真实标签和预测标签，返回原始 Macro-F1 及其 95% 百分位置信区间。"""
     yt = np.asarray(y_true)
     yp = np.asarray(y_pred)
     point = float(f1_score(yt, yp, average="macro", zero_division=0))
